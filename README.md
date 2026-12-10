@@ -6,5 +6,5 @@
 1. Nguyễn Mạnh Lân - 2411855
 2. Trần Ngọc Luân - 2411980
 3. Lê Quang Nguyên Phong - 2412638
-## Hướng dẫn tìm code
+## Hướng dẫn tìm code:
 Các bài Exercise từ 1 đến 10 được lưu trong các nhánh Exercisex của repository này.
